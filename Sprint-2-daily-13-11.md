@@ -1,0 +1,1 @@
+En esta reunión e llevó a cabo el video del demo de la aplicación y se volvieron  resolver en grupo algunos conflictos que presentaba la página una vez hosteada. Se terminó de oraganizar el main del github con los archivos y las carpetas necesarias.
