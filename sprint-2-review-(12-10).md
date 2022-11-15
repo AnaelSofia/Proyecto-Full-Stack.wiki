@@ -1,0 +1,1 @@
+En el review del sprint 2 se puso en común lo que estaba hecho, y se resolvieron en grupo algunos inconvenientes de navegabilidad y de responsive que seguían apareciendo en el front y se planifico la realización del video.
