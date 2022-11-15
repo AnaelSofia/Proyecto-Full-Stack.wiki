@@ -1,0 +1,1 @@
+En este daily se revisaron correcciones del sprint, se volvieron a distribuir tareas para cambiar el nav bar y agregar el footer (que había faltado en el sprint 1). Nuevamente se organizó el main del repositorio remoto y se discutió de la manera a realizar el hosting de la página. Se decidió sacar algunos elemenots que estaban realizados en bootstrap.
