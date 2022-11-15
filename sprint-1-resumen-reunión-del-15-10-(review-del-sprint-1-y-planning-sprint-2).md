@@ -1,0 +1,1 @@
+En la siguiente reunión se revisaron las pantallas realizadas y se agregó el responsive a algunas pantallas mientras se compartió la parte del backend realizada. Se reconoció que hubo tareas no logradas para el sprint 1 y se delegaron para el próximo sprint con las nuevas tareas a realizar.
