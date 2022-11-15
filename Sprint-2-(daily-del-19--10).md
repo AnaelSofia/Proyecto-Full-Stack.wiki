@@ -1,0 +1,2 @@
+En esta Reunión se puso en común el estado de las páginas y se organizaron archivos en github, 
+se acomodó parte del código que se había roto con algunos merge. Y por último se discutió sobre que pantallas no íbamos a necesitar ya no servían como pensábamos.
