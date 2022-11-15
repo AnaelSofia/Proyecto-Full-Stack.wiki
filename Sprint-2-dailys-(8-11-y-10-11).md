@@ -1,0 +1,1 @@
+En estos días hubo pequeñas reuniones con algunos integrantes del grupo encargado del front para poder resolver conflictos en formularios de html y algunos problemas con el css trabajando en conjunto en el meet.
